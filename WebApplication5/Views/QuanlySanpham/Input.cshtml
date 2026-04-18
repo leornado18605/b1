@@ -1,0 +1,54 @@
+﻿
+@{
+    ViewBag.Title = "Input";
+}
+
+<h2>Nhap thong tin 1 san pham</h2>
+
+<form action="/QuanlySanpham/Output" method="post">
+
+    <table>
+        <tr>
+            <th>Ma san pham</th>
+            <td>
+                <input type="text" name="masp" />
+            </td>
+        </tr>
+
+        <tr>
+            <th>Ten san pham</th>
+            <td>
+                <input type="text" name="tensanpham" />
+            </td>
+        </tr>
+
+        <tr>
+            <th>So luong</th>
+            <td>
+                <input type="number" name="soluong" />
+            </td>
+        </tr>
+
+        <tr>
+            <th>Gia tien</th>
+            <td>
+                <input type="number" name="giatien" />
+            </td>
+        </tr>
+
+        <tr>
+            <th>Giam gia</th>
+            <td>
+                <input type="radio" name="giamgia" value="1" /> Co
+                <input type="radio" name="giamgia" value="0" /> Khong
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <button type="submit">GUI</button>
+            </td>
+        </tr>
+    </table>
+</form>
+

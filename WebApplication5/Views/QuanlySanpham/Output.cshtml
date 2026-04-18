@@ -1,0 +1,40 @@
+﻿@model WebApplication5.Models.Sanpham
+@{
+    ViewBag.Title = "Output";
+}
+
+<h2>Output</h2>
+
+@section styles
+{
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+
+        tr, th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+}
+<h2>Danh sach 1</h2>
+
+    <table>
+        <tr>
+            <th>Ma san pham</th>
+            <th>Ten san pham</th>
+            <th>So luong</th>
+            <th>Gia tien</th>
+            <th>Giam gia</th>
+        </tr>
+
+        <tr>
+            <td>@Model.masp</td>
+            <td>@Model.tensanpham</td>
+            <td>@Model.soluong</td>
+            <td>@Model.giatien</td>
+            <td>@Model.giamgia</td>
+        </tr>
+
+    </table>
